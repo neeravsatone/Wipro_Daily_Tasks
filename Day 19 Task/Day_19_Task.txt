@@ -1,0 +1,70 @@
+ ___________Story 1 — Store Employee Info___________
+
+
+let employeeName = "John Doe";      // string
+let age = 25;                      // number
+let salary = 40000;                // number
+let department = "IT";             // string
+
+console.log("Employee Details:");
+console.log("Name:", employeeName);
+console.log("Age:", age);
+console.log("Salary:", salary);
+console.log("Department:", department);
+
+------------------------------------------------------
+
+ ___________Story 2 — Salary Calculator ___________
+
+
+let bonus = salary * 0.10;
+let finalSalary = salary + bonus;
+
+console.log("\nSalary Details:");
+console.log("Bonus:", bonus);
+console.log("Final Salary:", finalSalary);
+
+------------------------------------------------------
+
+ ___________Story 3 — Type Validator ___________
+
+
+console.log("\nType Validation:");
+console.log("Type of Name:", typeof employeeName);
+console.log("Type of Age:", typeof age);
+console.log("Type of Salary:", typeof salary);
+console.log("Type of Department:", typeof department);
+
+------------------------------------------------------
+
+ ___________Story 4 — Age Eligibility Checker___________
+
+
+console.log("\nAge Eligibility Check:");
+
+if (age >= 18) {
+  console.log("Eligible for job interview");
+} else {
+  console.log("Not eligible for job interview");
+}
+
+------------------------------------------------------
+
+ ___________Story 5 — Login Access System ___________
+
+
+let userRole = "hr"; // admin | hr | employee
+
+console.log("\nLogin Access:");
+
+if (userRole === "admin") {
+  console.log("Admin access granted");
+} else if (userRole === "hr") {
+  console.log("HR access granted");
+} else if (userRole === "employee") {
+  console.log("Employee access granted");
+} else {
+  console.log("Access denied");
+}
+
+------------------------------------------------------
